@@ -42,7 +42,7 @@ These are the only ArbiPerp accounts. Anything else using the name is not us.
 | CA | [`0x8E6cC54ed6fEda8650670900195C926028054900`](https://robinhoodchain.blockscout.com/token/0x8E6cC54ed6fEda8650670900195C926028054900) |
 | Buy | [ponsfamily launchpad](https://ponsfamily.com/launchpad/0x8e6cc54ed6feda8650670900195c926028054900) |
 | Chain | Robinhood Chain (chain id 4663) |
-| Use | Access pass for routing: burn 10,000 $ARBIPERP, or pay 0.001 ETH that buys $ARBIPERP back and burns it |
+| Use | Access pass for routing (live): burn 10,000 $ARBIPERP, or pay 0.001 ETH that buys $ARBIPERP back in its Uniswap v4 launch pool and burns it |
 
 This is the only $ARBIPERP. The same address is on [arbiperp.com](https://arbiperp.com) and [X](https://x.com/UseArbiperp).
 
@@ -53,7 +53,9 @@ Every pass removes $ARBIPERP from supply. That is the flywheel: more carries rou
 | Contract | Address | Source |
 |---|---|---|
 | ArbiPerpRouter v2 | [`0xCf4473f508336F27c6361a2111b14419a1306724`](https://robinhoodchain.blockscout.com/address/0xCf4473f508336F27c6361a2111b14419a1306724) | [Sourcify exact match](https://repo.sourcify.dev/4663/0xCf4473f508336F27c6361a2111b14419a1306724) |
-| ArbiPerpGate | [`0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f`](https://robinhoodchain.blockscout.com/address/0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f) | [Sourcify exact match](https://repo.sourcify.dev/4663/0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f) |
+| ArbiPerpGateV2 (live pass) | [`0x5D80F4B572B358A65bBD90209655F05f83A8Df4a`](https://robinhoodchain.blockscout.com/address/0x5D80F4B572B358A65bBD90209655F05f83A8Df4a) | [Sourcify exact match](https://repo.sourcify.dev/4663/0x5D80F4B572B358A65bBD90209655F05f83A8Df4a) |
+| ArbiPerpV4Buy (pass buyback) | [`0x1eE3e49eF3a7AF9A4D0c85C4979ED70E1Bb9E01A`](https://robinhoodchain.blockscout.com/address/0x1eE3e49eF3a7AF9A4D0c85C4979ED70E1Bb9E01A) | [Sourcify exact match](https://repo.sourcify.dev/4663/0x1eE3e49eF3a7AF9A4D0c85C4979ED70E1Bb9E01A) |
+| ArbiPerpGate v1 (retired, never held funds) | [`0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f`](https://robinhoodchain.blockscout.com/address/0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f) | [Sourcify exact match](https://repo.sourcify.dev/4663/0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f) |
 | ArbiPerpRouter v1 (retired) | [`0xfb149B552724D596867d75fEDEF15AE4E2c11AAc`](https://robinhoodchain.blockscout.com/address/0xfb149B552724D596867d75fEDEF15AE4E2c11AAc) | [Sourcify exact match](https://repo.sourcify.dev/4663/0xfb149B552724D596867d75fEDEF15AE4E2c11AAc) |
 
 Contracts, not tokens: never send funds to them directly. Deploy block 134,046,039; owner `0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95`; router fee 0.

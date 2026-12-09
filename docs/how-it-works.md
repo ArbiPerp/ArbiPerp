@@ -32,22 +32,29 @@ The perp leg trades on Hyperliquid's stock perps (the xyz market). The app makes
 approve once from your wallet. That key can place and close orders on your perp account; it cannot withdraw. It never
 leaves your browser.
 
-## Access pass: ArbiPerpGate
+## Access pass: ArbiPerpGateV2
 
 | Way in | What happens |
 |---|---|
 | `burnPass()` | 10,000 $ARBIPERP move from your wallet to the gate and are burned in the same transaction |
-| `ethPass()` | 0.001 ETH is spent on $ARBIPERP on its launch curve, and every token bought is burned |
+| `ethPass()` | 0.001 ETH buys $ARBIPERP in its Uniswap v4 launch pool through ArbiPerpV4Buy, and every token bought is burned |
 
 Each pass opens 24 hours of routing; passes stack. The gate has no withdraw: ETH can only buy and burn $ARBIPERP.
-Until the coin launches, only the ETH pass is open and its ETH waits in the gate; once the coin is set (one time only,
-and only a launch-curve coin priced in ETH), waiting ETH is spent on it with `flush`.
+$ARBIPERP is a Pons v3 coin: it launched straight into a Uniswap v4 pool (ETH / $ARBIPERP, fee 0, tick spacing 200),
+with no bonding curve. ArbiPerpV4Buy swaps pass ETH in that one pool, sends the coins to the gate, and returns any ETH
+the pool did not take; it holds nothing between calls. The gate burns every coin it receives in the same transaction.
+The owner sets the coin once and can point the gate at a different buy adapter; if a buy fails the pass still opens
+and the ETH waits in the gate for `flush`, which can only buy and burn.
+
+The first gate (v1) only accepted a coin sold from a launch curve, so it could never take $ARBIPERP. It never held
+ETH and is retired; the router now points at v2.
 
 ## Tests
 
-26 tests on a fork of Robinhood Chain mainnet (real pools, real stock tokens, real USDG):
+34 tests on a fork of Robinhood Chain mainnet (real pools, real stock tokens, real USDG):
 14 for the router, including a $50 buy and sell through the pool of every one of the 27 board stocks,
-and 12 for the gate, using a live launch-curve coin as a stand-in for $ARBIPERP.
+12 for gate v1, and 8 for gate v2 on the real $ARBIPERP coin and its v4 pool (ETH pass buys back and burns,
+burn pass removes exactly 10,000, the live router refuses an open without a pass and fills it with one).
 
 ```
 cd contracts
