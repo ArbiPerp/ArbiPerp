@@ -1,0 +1,17 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+test = "test"
+script = "script"
+solc = "0.8.28"
+optimizer = true
+optimizer_runs = 1000
+evm_version = "cancun"
+code_size_limit = 98304
+
+[fuzz]
+runs = 256
+
+[rpc_endpoints]
+rhood = "https://rpc.mainnet.chain.robinhood.com"

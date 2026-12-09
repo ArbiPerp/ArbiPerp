@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#b39dfb"/><g transform="translate(9 9) scale(.82)" fill="none" stroke="#1b1230" color="#1b1230" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="currentColor" fill-rule="evenodd" stroke-width="1.6" d="M50 7 L38.3 38.3 L7.5 50 L38.3 61.7 L50 93 L61.7 61.7 L92.5 50 L61.7 38.3 Z M50 20.5 L43.6 37.2 Q42.2 42.2 37.2 43.6 L20.5 50 L37.2 56.4 Q42.2 57.8 43.6 62.8 L50 79.5 L56.4 62.8 Q57.8 57.8 62.8 56.4 L79.5 50 L62.8 43.6 Q57.8 42.2 56.4 37.2 Z"/>
+  <path fill="currentColor" stroke-width="1.2" d="M50 31.5 L47.6 42.4 Q46.6 46.6 42.4 47.6 L31.4 50 L42.4 52.4 Q46.6 53.4 47.6 57.6 L50 68.6 L52.4 57.6 Q53.4 53.4 57.6 52.4 L68.6 50 L57.6 47.6 Q53.4 46.6 52.4 42.4 Z"/>
+  <g id="q" stroke-width="2.7">
+    <path d="M31.6 18.2 V24.7 L40.8 33.9"/><rect x="28.65" y="12.25" width="5.9" height="5.9" rx=".9"/>
+    <path d="M20 28.5 L27.7 36.2 H40"/><rect x="14.15" y="24.55" width="5.9" height="5.9" rx=".9"/>
+  </g>
+  <use href="#q" transform="matrix(-1 0 0 1 100 0)"/>
+  <use href="#q" transform="matrix(1 0 0 -1 0 100)"/>
+  <use href="#q" transform="matrix(-1 0 0 -1 100 100)"/>
+</g></svg>

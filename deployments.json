@@ -1,0 +1,40 @@
+{
+ "chain": "Robinhood Chain",
+ "chainId": 4663,
+ "rpc": "https://rpc.mainnet.chain.robinhood.com",
+ "explorer": "https://robinhoodchain.blockscout.com",
+ "contracts": {
+  "ArbiPerpRouter": {
+   "address": "0xCf4473f508336F27c6361a2111b14419a1306724",
+   "version": 2,
+   "block": 134046039,
+   "tx": "0xb7eb0d8cd12db73f04d2db0e199fca2e6bbed96997a2fb7fcaf451ac267558f4",
+   "sourcify": "exact_match"
+  },
+  "ArbiPerpGate": {
+   "address": "0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f",
+   "block": 134046039,
+   "tx": "0xb7eb0d8cd12db73f04d2db0e199fca2e6bbed96997a2fb7fcaf451ac267558f4",
+   "sourcify": "exact_match"
+  },
+  "ArbiPerpRouterV1": {
+   "address": "0xfb149B552724D596867d75fEDEF15AE4E2c11AAc",
+   "status": "retired, not used by the app (no gate)",
+   "sourcify": "exact_match"
+  }
+ },
+ "owner": "0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95",
+ "feeBps": 0,
+ "deployedAt": "2026-12-09T16:55:53Z",
+ "dependencies": {
+  "UniswapV3Factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
+  "USDG": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+  "stockTokenCodehash": "0x6c1fdd40002dcb440c7fff6a84171404d279ccb057803b65826f7546acd65630"
+ },
+ "pass": {
+  "burn": "10,000 $ARBIPERP",
+  "eth": "0.001 ETH (buys back $ARBIPERP and burns it)",
+  "hours": 24,
+  "token": "to be announced"
+ }
+}
