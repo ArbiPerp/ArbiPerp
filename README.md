@@ -39,8 +39,12 @@ These are the only ArbiPerp accounts. Anything else using the name is not us.
 | | |
 |---|---|
 | Token | $ARBIPERP |
-| CA | To be announced, only on [arbiperp.com](https://arbiperp.com), [X](https://x.com/UseArbiperp) and this README |
+| CA | [`0x8E6cC54ed6fEda8650670900195C926028054900`](https://robinhoodchain.blockscout.com/token/0x8E6cC54ed6fEda8650670900195C926028054900) |
+| Buy | [ponsfamily launchpad](https://ponsfamily.com/launchpad/0x8e6cc54ed6feda8650670900195c926028054900) |
+| Chain | Robinhood Chain (chain id 4663) |
 | Use | Access pass for routing: burn 10,000 $ARBIPERP, or pay 0.001 ETH that buys $ARBIPERP back and burns it |
+
+This is the only $ARBIPERP. The same address is on [arbiperp.com](https://arbiperp.com) and [X](https://x.com/UseArbiperp).
 
 Every pass removes $ARBIPERP from supply. That is the flywheel: more carries routed, more $ARBIPERP burned.
 
