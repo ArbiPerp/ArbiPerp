@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs';
 
 const RPC = process.env.RPC || 'https://rpc.mainnet.chain.robinhood.com';
-const ROUTER = '0xCf4473f508336F27c6361a2111b14419a1306724';
+const ROUTER = '0xCf58AeF16418a61536AC5D16C304477a13523bB2';
 const POOLS = JSON.parse(readFileSync(new URL('./pools.json', import.meta.url)));
 
 const [sym = 'NVDA', amount = '100', side = 'buy'] = process.argv.slice(2);

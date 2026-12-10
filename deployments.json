@@ -5,27 +5,29 @@
  "explorer": "https://robinhoodchain.blockscout.com",
  "contracts": {
   "ArbiPerpRouter": {
-   "address": "0xCf4473f508336F27c6361a2111b14419a1306724",
-   "version": 2,
-   "block": 134046039,
-   "tx": "0xb7eb0d8cd12db73f04d2db0e199fca2e6bbed96997a2fb7fcaf451ac267558f4",
+   "address": "0xCf58AeF16418a61536AC5D16C304477a13523bB2",
+   "version": 3,
+   "block": 134367961,
+   "tx": "0xa2d42f634cc39a7a83f5e945bb34e5fb8ae67e31e77c8c2f7d9f318a8fae1a36",
    "sourcify": "exact_match"
   },
-  "ArbiPerpGate": {
-   "address": "0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f",
-   "block": 134046039,
-   "tx": "0xb7eb0d8cd12db73f04d2db0e199fca2e6bbed96997a2fb7fcaf451ac267558f4",
-   "sourcify": "exact_match"
+  "ArbiPerpGateV3": {
+   "address": "0x2FbA5Db9B6932380a2aA099B53d8260328881f3b",
+   "block": 134367945,
+   "tx": "0x51724d90a0942a161d22626d5f45664cf9a1e57340088c0b8c28bfd7778f5241",
+   "sourcify": "exact_match",
+   "note": "coin and buy adapter fixed at deploy; reads Gate v2 passes"
   },
-  "ArbiPerpRouterV1": {
-   "address": "0xfb149B552724D596867d75fEDEF15AE4E2c11AAc",
-   "status": "retired, not used by the app (no gate)",
+  "ArbiPerpV4Buy": {
+   "address": "0xda776942ea63FA6db46eC85308AD3F99B7B066B7",
+   "block": 134367929,
+   "tx": "0x05240ba0330ce3735891a92661f01dec78b46798b204d1ec58aa5716df5ca4af",
    "sourcify": "exact_match"
   }
  },
- "owner": "0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95",
+ "owner": "0x56625FC59d95C04428b79DE91B7C7B9B4F9a84ec",
  "feeBps": 0,
- "deployedAt": "2026-12-09T16:55:53Z",
+ "deployedAt": "2026-12-10T02:11:58Z",
  "dependencies": {
   "UniswapV3Factory": "0x1f7d7550B1b028f7571E69A784071F0205FD2EfA",
   "USDG": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
@@ -36,5 +38,13 @@
   "eth": "0.001 ETH (buys back $ARBIPERP and burns it)",
   "hours": 24,
   "token": "0x8E6cC54ed6fEda8650670900195C926028054900"
+ },
+ "retired": {
+  "owner": "0xAcac431840CAC07644Fa2cA7465ecCcd23E38B95",
+  "ArbiPerpRouterV2": "0xCf4473f508336F27c6361a2111b14419a1306724",
+  "ArbiPerpGateV2": "0x5D80F4B572B358A65bBD90209655F05f83A8Df4a",
+  "ArbiPerpV4BuyV2": "0x1eE3e49eF3a7AF9A4D0c85C4979ED70E1Bb9E01A",
+  "ArbiPerpRouterV1": "0xfb149B552724D596867d75fEDEF15AE4E2c11AAc",
+  "ArbiPerpGateV1": "0xbB4Ec2D827854040C23c2EB6511d3532b4589f8f"
  }
 }

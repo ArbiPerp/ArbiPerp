@@ -1,7 +1,7 @@
-// Read ArbiPerpGateV2 (the live pass gate): pass terms, burn totals and whether a wallet holds a pass.
+// Read ArbiPerpGateV3 (the live pass gate): pass terms, burn totals and whether a wallet holds a pass.
 // node examples/pass.mjs [wallet]
 const RPC = process.env.RPC || 'https://rpc.mainnet.chain.robinhood.com';
-const GATE = '0x5D80F4B572B358A65bBD90209655F05f83A8Df4a';
+const GATE = '0x2FbA5Db9B6932380a2aA099B53d8260328881f3b';
 const wallet = process.argv[2];
 
 const sel = {

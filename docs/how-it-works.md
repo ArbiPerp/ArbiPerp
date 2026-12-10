@@ -24,7 +24,7 @@ An exact-input swap between USDG and one Robinhood stock token, in one canonical
 - Exact input, fully filled, with your minimum out and deadline.
 - Nothing held: tokens go from you to the pool and back to you inside the transaction.
 - Fee in USDG, capped in code at 0.30%, launched at 0.
-- `open` needs an access pass from ArbiPerpGate. `close` never does.
+- `open` needs an access pass from ArbiPerpGateV3. `close` never does.
 
 ## Perp leg
 
@@ -32,7 +32,7 @@ The perp leg trades on Hyperliquid's stock perps (the xyz market). The app makes
 approve once from your wallet. That key can place and close orders on your perp account; it cannot withdraw. It never
 leaves your browser.
 
-## Access pass: ArbiPerpGateV2
+## Access pass: ArbiPerpGateV3
 
 | Way in | What happens |
 |---|---|
@@ -43,18 +43,21 @@ Each pass opens 24 hours of routing; passes stack. The gate has no withdraw: ETH
 $ARBIPERP is a Pons v3 coin: it launched straight into a Uniswap v4 pool (ETH / $ARBIPERP, fee 0, tick spacing 200),
 with no bonding curve. ArbiPerpV4Buy swaps pass ETH in that one pool, sends the coins to the gate, and returns any ETH
 the pool did not take; it holds nothing between calls. The gate burns every coin it receives in the same transaction.
-The owner sets the coin once and can point the gate at a different buy adapter; if a buy fails the pass still opens
-and the ETH waits in the gate for `flush`, which can only buy and burn.
+The coin and the buy adapter are fixed in GateV3 at deploy: no function can change them, for the owner or anyone.
+If a buy fails the pass still opens and the ETH waits in the gate for `flush`, which can only buy and burn.
+GateV3 also reads the retired Gate v2, so a pass bought there counts until it ends, and a new pass starts where it ends.
 
 The first gate (v1) only accepted a coin sold from a launch curve, so it could never take $ARBIPERP. It never held
-ETH and is retired; the router now points at v2.
+ETH and is retired. Gate v2 let the owner point pass ETH at a different buy adapter; v3 removed that power, and the
+v3 router (from the dedicated ArbiPerp wallet) points at v3. The v2 router and gate are retired.
 
 ## Tests
 
-34 tests on a fork of Robinhood Chain mainnet (real pools, real stock tokens, real USDG):
+43 tests on a fork of Robinhood Chain mainnet (real pools, real stock tokens, real USDG):
 14 for the router, including a $50 buy and sell through the pool of every one of the 27 board stocks,
 12 for gate v1, and 8 for gate v2 on the real $ARBIPERP coin and its v4 pool (ETH pass buys back and burns,
-burn pass removes exactly 10,000, the live router refuses an open without a pass and fills it with one).
+burn pass removes exactly 10,000, the live router refuses an open without a pass and fills it with one), and 9 for
+the v3 set (no adapter or coin setter, v2 passes carry over and stack, the v3 router opens only with a pass).
 
 ```
 cd contracts
